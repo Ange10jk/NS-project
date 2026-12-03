@@ -1,0 +1,120 @@
+{
+  "source_url": "https://osf.io/download/3bzg2/",
+  "source_sha256": "66cfe601bc66b8c6c47e18bdfbead2f807f39f409af2f9e59b59d6e893b16f90",
+  "participant_identity": "Combine source block (detected by reset of original CSV index) with sub_num; sub_num alone is not globally unique.",
+  "source_block_start_csv_rows": [
+    2,
+    110154
+  ],
+  "source_block_subject_counts": {
+    "1": 562,
+    "2": 567
+  },
+  "raw_rows": 221284,
+  "raw_participant_records": 1129,
+  "catch_error_distribution": {
+    "0": 914,
+    "1": 135,
+    "2": 43,
+    "3": 9,
+    "4": 12,
+    "5": 3,
+    "6": 4,
+    "7": 4,
+    "8": 1,
+    "9": 1,
+    "10": 2,
+    "11": 1
+  },
+  "excluded_participants_catch_errors_ge_2": 80,
+  "participants_passing_catch_rule": 1049,
+  "rows_after_subject_filter": 205604,
+  "exact_noncatch_rows_before_rt": 132174,
+  "removed_rt_below_0_3": 180,
+  "removed_rt_above_10": 5903,
+  "retained_rows": 126091,
+  "participants_with_retained_trials": 1049,
+  "participants_with_both_tasks": 1049,
+  "task_totals": {
+    "time": 62947,
+    "risk": 63144
+  },
+  "per_subject_retained_counts_among_catch_passers": {
+    "time": {
+      "min": 25,
+      "median": 61,
+      "mean": 60.00667302192564,
+      "max": 63,
+      "distribution": {
+        "25": 1,
+        "36": 1,
+        "38": 1,
+        "40": 1,
+        "44": 1,
+        "45": 3,
+        "46": 1,
+        "47": 1,
+        "48": 1,
+        "49": 2,
+        "50": 8,
+        "51": 11,
+        "52": 12,
+        "53": 12,
+        "54": 19,
+        "55": 23,
+        "56": 31,
+        "57": 53,
+        "58": 47,
+        "59": 93,
+        "60": 129,
+        "61": 139,
+        "62": 228,
+        "63": 231
+      }
+    },
+    "risk": {
+      "min": 15,
+      "median": 61,
+      "mean": 60.19447092469018,
+      "max": 63,
+      "distribution": {
+        "15": 1,
+        "33": 1,
+        "39": 1,
+        "41": 2,
+        "42": 1,
+        "43": 2,
+        "44": 1,
+        "46": 3,
+        "47": 2,
+        "48": 2,
+        "49": 2,
+        "50": 4,
+        "51": 10,
+        "52": 6,
+        "53": 7,
+        "54": 19,
+        "55": 16,
+        "56": 33,
+        "57": 39,
+        "58": 56,
+        "59": 101,
+        "60": 93,
+        "61": 167,
+        "62": 207,
+        "63": 273
+      }
+    }
+  },
+  "rules": [
+    "Exclude entire participant when >=2 of all 14 catch trials choose variable option (choice=2).",
+    "Keep exact conditions (amb_ex=1) and ordinary trials (catch_pro=2).",
+    "Keep RT in inclusive interval [0.3, 10] seconds.",
+    "No additional DDM participant exclusions or minimum-trial threshold are applied."
+  ],
+  "source_discrepancies": [
+    "Public combined file has 1129 participant records; paper reports recruitment of 1128.",
+    "Each public participant has 196 rows; the two guides identify 14 omitted zero-width ambiguity trials out of the 210 formal trials. All 14 catch trials and 126 ordinary exact trials remain.",
+    "Paper reports 36 catch-rule exclusions; this script independently recomputes the agreed >=2-error rule from current public rows."
+  ]
+}
