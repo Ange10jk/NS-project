@@ -181,7 +181,7 @@ $$P(\text{选 B}) = \frac{1}{1 + \exp\big(-\beta(V_B - V_A)\big)}$$
 
 在价值接近的题目上，个体不仅选择摇摆，作答时间也通常更长；而在价值悬殊的题目上，作答往往迅速而果断。反应时因此携带了 choice-only 模型未利用的价值敏感度信息。
 
-扩展沿用主分析的 `200 − delay` 映射与双曲折扣、幂效用价值函数，先计算两选项的主观价值差，再参照 [Guo 等人的 DDM 框架](https://pmc.ncbi.nlm.nih.gov/articles/PMC12627198/)（本地亦附有公开 Stan 参考实现 [gs_hyp.stan](bwnxh-osfstorage-archive/gs_hyp.stan)），由价值差驱动证据累积的漂移率 $v$，并与决策边界分离度 $b$、起始点偏差 $z$ 及非决策时间 $ndt$ 共同预测每一试次的联合分布 `(选择, 反应时)`。
+扩展沿用主分析的 `200 − delay` 映射与双曲折扣、幂效用价值函数，先计算两选项的主观价值差，再参照 [Guo 等人的 DDM 框架](https://pmc.ncbi.nlm.nih.gov/articles/PMC12627198/)（本地亦附有公开 Stan 参考实现 [gs_hyp.stan](guo_2025_osf_archive/gs_hyp.stan)），由价值差驱动证据累积的漂移率 $v$，并与决策边界分离度 $b$、起始点偏差 $z$ 及非决策时间 $ndt$ 共同预测每一试次的联合分布 `(选择, 反应时)`。
 
 ### 2. 分步实施计划
 
