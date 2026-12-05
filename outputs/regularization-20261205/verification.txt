@@ -1,0 +1,1 @@
+8 reference-likelihood and constant-choice shrinkage pairs passed; extreme log-loss check passed

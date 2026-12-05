@@ -1,0 +1,24 @@
+{
+  "participant_task_fits": 2098,
+  "optimizer_failures": 0,
+  "preference_boundaries": 39,
+  "beta_boundaries": 163,
+  "constant_choice_fits": 56,
+  "heldout_fit_failures": 0,
+  "heldout_mean_by_participant": {
+    "model_log_loss": {
+      "risk": 0.7223449466391055,
+      "time": 0.6225779633162608
+    },
+    "baseline_log_loss": {
+      "risk": 0.6683095334990259,
+      "time": 0.5030958018371923
+    },
+    "improvement": {
+      "risk": -0.05403541314007961,
+      "time": -0.11948216147906848
+    }
+  },
+  "inference_status": "exploratory_pending_recovery_reliability_and_predictive_review",
+  "parameter_uncertainty": "Not estimated: bootstrap covers participant sampling only"
+}

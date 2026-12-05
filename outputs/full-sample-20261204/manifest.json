@@ -1,0 +1,61 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-04T08:19:21.718541+00:00",
+  "arguments": {
+    "stage": "all",
+    "data_dir": "D:\\南哪\\大三上\\神经科学导论\\project\\guo_2025_time_and_risk",
+    "output": "project\\outputs\\full-sample-20261204",
+    "seed": 20261203,
+    "limit": null,
+    "discount": "hyperbolic",
+    "no_rt_filter": false,
+    "diagnostic_only": false,
+    "split_repeats": 5,
+    "bootstrap": 1000,
+    "recovery_n": 60,
+    "recovery_repeats": 3
+  },
+  "python": "3.11.16 (main, Sep  1 2026, 14:15:24) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2"
+  },
+  "analysis_sha256": "c9cb7cfcaf6f50139c011f8e416aa32bf56b1feceb73fd10a44bb5ecddcd810b",
+  "bounds_in_log_space": {
+    "time": [
+      [
+        -11.5,
+        2.3
+      ],
+      [
+        -4.6,
+        4.6
+      ]
+    ],
+    "risk": [
+      [
+        -2.995732273553991,
+        1.6094379124341003
+      ],
+      [
+        -4.6,
+        4.6
+      ]
+    ]
+  },
+  "amount_scale_eur": 5.0,
+  "model_provenance": {
+    "value_functions": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12627198/",
+    "choice_rule": "Project's choice-only logistic simplification; not paper DDM"
+  },
+  "delay_semantics_status": "user_accepted_inference_wait_200_minus_raw_delay",
+  "inference_valid": false,
+  "inference_note": "Mapping adopted; scientific validity still requires model validation",
+  "scope": "all_eligible_participants",
+  "analyzed_participants": 1049,
+  "analyzed_trials": 126091,
+  "finished_utc": "2026-12-04T08:32:04.407593+00:00"
+}

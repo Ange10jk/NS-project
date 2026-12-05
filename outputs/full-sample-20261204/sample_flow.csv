@@ -1,0 +1,6 @@
+﻿stage,participants,trials
+raw,1129,221284
+catch_pass,1049,205604
+exact_noncatch,1049,132174
+rt_0.3_to_10,1049,126091
+selected_policy,1049,126091

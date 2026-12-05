@@ -1,0 +1,31 @@
+{
+  "raw_sha256": "66cfe601bc66b8c6c47e18bdfbead2f807f39f409af2f9e59b59d6e893b16f90",
+  "cached_screen_matches": true,
+  "rt_filter": true,
+  "task_trials": {
+    "risk": 63144,
+    "time": 62947
+  },
+  "source_blocks": {
+    "1": 562,
+    "2": 567
+  },
+  "excluded_catch_participants": 80,
+  "guide_attributes_equivalent": true,
+  "delay_unit": "day",
+  "amount_unit": "EUR",
+  "rt_unit": "second",
+  "delay_semantics_status": "user_accepted_inference_wait_200_minus_raw_delay",
+  "delay_mapping": "time only: waiting days = 200 - raw CSV delay; risk delay = 0",
+  "mapping_evidence": "User supplied cross-check of public data, guides and paper Figure 2, accepted 2026-12-04; inferred, not recovered preprocessing code",
+  "choice_mapping": "1 = fixed EUR 5; 2 = variable option; y = (choice == 2)",
+  "risk_loss_amount": "0 EUR, task-model assumption; no separate loss field in CSV",
+  "source_caveats": [
+    "1129 public records versus 1128 recruited in paper",
+    "80 recomputed catch exclusions versus 36 in paper",
+    "196 public rows per person versus 210 designed trials",
+    "Source block identifies concatenated data; task version is not inferred",
+    "Complement mapping is a user-accepted evidence-based inference; original CSV-to-Stan preprocessing is unavailable",
+    "RT is first click; choice/RT alignment must be checked before a DDM"
+  ]
+}
