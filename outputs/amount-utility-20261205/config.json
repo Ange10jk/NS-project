@@ -1,0 +1,149 @@
+{
+  "status": "completed",
+  "gammas": [
+    1.0,
+    0.5,
+    0.75,
+    1.25
+  ],
+  "strength": 8.0,
+  "bootstrap": 2000,
+  "seed": 20261206,
+  "python": "3.11.16 (main, Sep  1 2026, 14:15:24) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "pandas": "3.0.6",
+  "scipy": "1.17.1",
+  "sha256": {
+    "D:\\南哪\\大三上\\神经科学导论\\project\\outputs\\amount-utility-20261205\\sensitivity.py": "d28101c0be7e5115e0b5a8b8d46be3a3aa1f8ee72466a0f46851dcf976ece1a2",
+    "D:\\南哪\\大三上\\神经科学导论\\project\\outputs\\regularization-20261205\\validate.py": "de7f86dda7e92940c0c95cd9bdf5dd5724c326a25239f95f9956a821828249ac",
+    "D:\\南哪\\大三上\\神经科学导论\\project\\analysis.py": "c9cb7cfcaf6f50139c011f8e416aa32bf56b1feceb73fd10a44bb5ecddcd810b",
+    "D:\\南哪\\大三上\\神经科学导论\\project\\outputs\\regularization-20261205\\split.csv": "73a370e02ac66050ced7357be1d703423c6020dc69a9e2eb744e84979dfe7b68",
+    "D:\\南哪\\大三上\\神经科学导论\\project\\outputs\\regularization-20261205\\config.json": "43b3b59a400616b376f49d37badb0154ae92d82b20433d8099f41866b41fa7b3",
+    "D:\\南哪\\大三上\\神经科学导论\\project\\outputs\\regularization-20261205\\regularized_full_parameters.csv": "e8ea424ad01e345f54f7c6c9cf846dce0300e37eb86d6df317040718b0bd8969"
+  },
+  "priors": {
+    "1.0": {
+      "outer": {
+        "center": [
+          -3.974945117936017,
+          1.9811622470998025
+        ],
+        "scale": [
+          0.9200400836359638,
+          0.8364680653272553
+        ]
+      },
+      "full": {
+        "center": [
+          -3.963124903661575,
+          1.9193965359430367
+        ],
+        "scale": [
+          0.9205680842482941,
+          0.651630369779858
+        ]
+      }
+    },
+    "0.5": {
+      "outer": {
+        "center": [
+          -5.079455523032326,
+          2.517630306355101
+        ],
+        "scale": [
+          0.6915781668380688,
+          0.7559855869162976
+        ]
+      },
+      "full": {
+        "center": [
+          -5.072175722628738,
+          2.4696473091754116
+        ],
+        "scale": [
+          0.7131156751473178,
+          0.5829834192598724
+        ]
+      }
+    },
+    "0.75": {
+      "outer": {
+        "center": [
+          -4.475200830586346,
+          2.196666218630186
+        ],
+        "scale": [
+          0.8064261106295024,
+          0.7916890579227606
+        ]
+      },
+      "full": {
+        "center": [
+          -4.460614220584833,
+          2.129373495794811
+        ],
+        "scale": [
+          0.8212702332616023,
+          0.6355664986153196
+        ]
+      }
+    },
+    "1.25": {
+      "outer": {
+        "center": [
+          -3.5373233321788176,
+          1.7972478903997857
+        ],
+        "scale": [
+          1.0004174866534996,
+          0.8300549006446665
+        ]
+      },
+      "full": {
+        "center": [
+          -3.5253513563002254,
+          1.7301172906486424
+        ],
+        "scale": [
+          1.0095076166737345,
+          0.6408035649766305
+        ]
+      }
+    }
+  },
+  "data_audit": {
+    "raw_sha256": "66cfe601bc66b8c6c47e18bdfbead2f807f39f409af2f9e59b59d6e893b16f90",
+    "cached_screen_matches": true,
+    "rt_filter": true,
+    "task_trials": {
+      "risk": 63144,
+      "time": 62947
+    },
+    "source_blocks": {
+      "1": 562,
+      "2": 567
+    },
+    "excluded_catch_participants": 80,
+    "guide_attributes_equivalent": true,
+    "delay_unit": "day",
+    "amount_unit": "EUR",
+    "rt_unit": "second",
+    "delay_semantics_status": "user_accepted_inference_wait_200_minus_raw_delay",
+    "delay_mapping": "time only: waiting days = 200 - raw CSV delay; risk delay = 0",
+    "mapping_evidence": "User supplied cross-check of public data, guides and paper Figure 2, accepted 2026-12-04; inferred, not recovered preprocessing code",
+    "choice_mapping": "1 = fixed EUR 5; 2 = variable option; y = (choice == 2)",
+    "risk_loss_amount": "0 EUR, task-model assumption; no separate loss field in CSV",
+    "source_caveats": [
+      "1129 public records versus 1128 recruited in paper",
+      "80 recomputed catch exclusions versus 36 in paper",
+      "196 public rows per person versus 210 designed trials",
+      "Source block identifies concatenated data; task version is not inferred",
+      "Complement mapping is a user-accepted evidence-based inference; original CSV-to-Stan preprocessing is unavailable",
+      "RT is first click; choice/RT alignment must be checked before a DDM"
+    ]
+  },
+  "linear_max_trial_loss_difference": 3.552713678800501e-15,
+  "initial_verification_error": "AssertionError('\\nNot equal to tolerance rtol=0, atol=1e-06\\n\\nMismatched elements: 1 / 1 (100%)\\nMax absolute difference among violations: 4.85482642e-06\\nMax relative difference among violations: 1.88174595e-05\\n ACTUAL: array(-0.257991)\\n DESIRED: array(-0.257996)')",
+  "linear_rho_absolute_difference": 4.854826421873959e-06,
+  "verification_fix_sha256": "180f912cf067c534a3d36b3ccb24fcae0f028b87a9524d782ee45714a4a1341b"
+}
