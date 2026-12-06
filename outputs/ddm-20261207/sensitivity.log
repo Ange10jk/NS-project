@@ -1,0 +1,13 @@
+strength 8.0 100 / 870
+strength 8.0 200 / 870
+strength 8.0 300 / 870
+strength 8.0 400 / 870
+strength 8.0 500 / 870
+strength 8.0 600 / 870
+strength 8.0 700 / 870
+strength 8.0 800 / 870
+strength 0.0 100 / 250
+strength 0.0 200 / 250
+ strength   n       rho    ci_low   ci_high  median_boundary  median_t0
+      8.0 870 -0.257747 -0.325186 -0.192587         3.819373   0.908293
+      0.0 250 -0.277413 -0.399776 -0.153658         3.273313   1.216108

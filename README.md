@@ -13,9 +13,9 @@
 | 第一轮，逐人无惩罚拟合 | [第一轮结果解读](outputs/full-sample-20261204/结果解读.md) | `manifest.json`、`heldout_scores.csv`、`split_half_reliability.csv` |
 | 第二轮，正则化主分析 | [第二轮验证报告](outputs/regularization-20261205/验证报告.md) | `config.json`、`split.csv`、`outer_comparison.csv`、`full_association.csv` |
 | 金额效用敏感性 | [敏感性分析报告](outputs/amount-utility-20261205/敏感性分析报告.md) | `config.json`、`comparison.csv`、`full_time_parameters.csv` |
-| 选择与反应时联合建模（DDM） | [研究设计中的扩展计划](plans/2026-12-03-time-risk-design.md#可选扩展知道一个人选得多快会改变我们的结论吗) | 目前为设计方案，尚无 DDM 拟合结果或可运行入口 |
+| 选择与反应时联合建模（DDM） | [DDM 扩展报告](outputs/ddm-20261207/DDM扩展报告.md) | `config.json`、`association.csv`、`outer_comparison.csv`、`recovery_summary.csv` |
 
-第一轮检验参数排名与预测表现。第二轮在一套新的共同留出题上比较原模型、正则化模型和固定选择率基线。敏感性分析沿用第二轮的划分，固定风险模型，只改变时间金额效用。两轮留出题和训练比例不同，预测改善幅度以第二轮同表对照为准。
+第一轮检验参数排名与预测表现。第二轮在一套新的共同留出题上比较原模型、正则化模型和固定选择率基线。敏感性分析沿用第二轮的划分，固定风险模型，只改变时间金额效用。两轮留出题和训练比例不同，预测改善幅度以第二轮同表对照为准。DDM 扩展只保留单次点击试次（870 人），在同一留出划分上并排比较"只拟合选择"与"联合拟合选择+反应时"：两种模型的时间折扣与风险厌恶负相关方向一致、大小接近（v2 ρ=−0.281，DDM ρ=−0.258，Δρ=+0.024，95% 区间 [−0.009, +0.056]）。
 
 ## 如何复跑
 
@@ -55,6 +55,18 @@ python -B outputs/rerun-amount-utility/sensitivity.py
 ```
 
 第一条核验随项目提供的第二轮划分、调参结果、留出分数、关联和模拟恢复。其余命令把脚本复制到 `outputs` 下同级的新目录再运行。第二轮脚本读取归档的 `full-sample-20261204`，金额敏感性脚本读取归档的 `regularization-20261205`，所以可以分别复跑。若复跑目录已存在，请换一个新名称。第一轮源码哈希用于第二轮的版本校验，建议按交付版保留 `analysis.py` 和原归档目录。
+
+### DDM 扩展：复跑与自检
+
+```powershell
+cd outputs/ddm-20261207
+python -B -m unittest test_ddm -v
+python -B ddm.py all
+python -B make_figures.py
+python -B sensitivity_strength.py
+```
+
+DDM 脚本读取归档的 `regularization-20261205`（划分与训练侧先验）和本地筛选数据；全量约十几分钟。小样本流程检查用 `python -B ddm.py all --limit 30 --output _smoke`。数值自检覆盖首次触边密度的归一化、选择概率恒等式和模拟选择率。
 
 ## 交付范围
 

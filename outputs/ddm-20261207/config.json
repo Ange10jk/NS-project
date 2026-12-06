@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "seed": 20261207,
+  "grid": [
+    0.5,
+    2.0,
+    8.0
+  ],
+  "single_click_only": true,
+  "rt_window": [
+    0.3,
+    10.0
+  ],
+  "density": "Wiener first-passage, z=0.5, diffusion=1, drift=beta*dV/a, series K=150",
+  "regularization": "pref/beta priors from v2 training side; a,t0 weak priors",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3"
+  },
+  "code_sha256": "a24db0cc1462b6e28e4f2714428f7180fc7606e1b408e4cdf217d3dcfad027cd",
+  "raw_sha256": "66cfe601bc66b8c6c47e18bdfbead2f807f39f409af2f9e59b59d6e893b16f90",
+  "evaluated_participants": 870,
+  "single_click_trials": 79499,
+  "single_click_trials_evaluable": 78894,
+  "selected_strength": {
+    "time": 2.0,
+    "risk": 0.5
+  },
+  "finished_utc": "2026-12-06T16:29:13.916181+00:00"
+}
